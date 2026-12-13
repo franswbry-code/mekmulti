@@ -1,0 +1,12 @@
+{
+  "itemGroup.mekmulti": "Mekanism Multiblock Tiers",
+  "message.mekmulti.not_formed": "Structure incomplete: place a Mekanism machine in the center and same-tier casings on all corners and edges.",
+  "block.mekmulti.casing_tier1": "Structure Casing Tier 1",
+  "block.mekmulti.controller_tier1": "Structure Controller Tier 1",
+  "block.mekmulti.casing_tier2": "Structure Casing Tier 2",
+  "block.mekmulti.controller_tier2": "Structure Controller Tier 2",
+  "block.mekmulti.casing_tier3": "Structure Casing Tier 3",
+  "block.mekmulti.controller_tier3": "Structure Controller Tier 3",
+  "block.mekmulti.casing_tier4": "Structure Casing Tier 4",
+  "block.mekmulti.controller_tier4": "Structure Controller Tier 4"
+}

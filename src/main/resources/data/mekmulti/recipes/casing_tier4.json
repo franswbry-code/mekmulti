@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "ACA",
+    "SAS"
+  ],
+  "key": {
+    "S": {
+      "item": "mekanism:alloy_atomic"
+    },
+    "A": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "C": {
+      "item": "mekmulti:casing_tier3"
+    }
+  },
+  "result": {
+    "item": "mekmulti:casing_tier4",
+    "count": 4
+  }
+}

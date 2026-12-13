@@ -1,0 +1,12 @@
+{
+  "itemGroup.mekmulti": "Mekanism Multibloco por Tier",
+  "message.mekmulti.not_formed": "Estrutura incompleta: coloque uma máquina do Mekanism no centro e blocos de estrutura do mesmo tier em todos os cantos e arestas.",
+  "block.mekmulti.casing_tier1": "Bloco de Estrutura Tier 1",
+  "block.mekmulti.controller_tier1": "Controlador de Estrutura Tier 1",
+  "block.mekmulti.casing_tier2": "Bloco de Estrutura Tier 2",
+  "block.mekmulti.controller_tier2": "Controlador de Estrutura Tier 2",
+  "block.mekmulti.casing_tier3": "Bloco de Estrutura Tier 3",
+  "block.mekmulti.controller_tier3": "Controlador de Estrutura Tier 3",
+  "block.mekmulti.casing_tier4": "Bloco de Estrutura Tier 4",
+  "block.mekmulti.controller_tier4": "Controlador de Estrutura Tier 4"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "ACA",
+    "SAS"
+  ],
+  "key": {
+    "S": {
+      "item": "mekanism:alloy_infused"
+    },
+    "A": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "C": {
+      "item": "mekmulti:casing_tier1"
+    }
+  },
+  "result": {
+    "item": "mekmulti:casing_tier2",
+    "count": 4
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "mekmulti:casing_tier1",
+    "mekmulti:controller_tier1",
+    "mekmulti:casing_tier2",
+    "mekmulti:controller_tier2",
+    "mekmulti:casing_tier3",
+    "mekmulti:controller_tier3",
+    "mekmulti:casing_tier4",
+    "mekmulti:controller_tier4"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mekmulti:casing_tier2"
+    },
+    {
+      "item": "mekanism:advanced_control_circuit"
+    }
+  ],
+  "result": {
+    "item": "mekmulti:controller_tier2"
+  }
+}
